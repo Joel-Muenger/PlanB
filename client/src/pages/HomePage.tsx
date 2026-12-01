@@ -53,7 +53,7 @@ export default function HomePage() {
             Mobilität Region Bern
           </span>
           <h1 className="mt-4 max-w-xl text-4xl font-extrabold leading-tight tracking-tight sm:text-5xl">
-            Wenn der Plan ausfällt, kommt <span className="text-wine">Plan B.</span>
+            Wenn der Plan A ausfällt, kommt <span className="text-wine">Plan B.</span>
           </h1>
           <p className="mt-5 max-w-lg text-base leading-relaxed text-slate-600">
             Finde bei ÖV-Störungen sofort eine passende Alternative – schnell, transparent und ohne
