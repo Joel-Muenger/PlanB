@@ -39,10 +39,10 @@ export default function Layout({ children }: PropsWithChildren) {
   return (
     <div
       className={`min-h-screen bg-sand text-wine ${
-        // In der iPhone-Vorschau liefert der iframe keine Safe Areas: Werte des iPhone 15 Pro.
+        // In der iPhone-Vorschau liefert der iframe keine Safe Areas: Werte des iPhone 17 Pro (styles.css).
         isEmbedded
-          ? 'pb-[34px] pt-[54px]'
-          : 'pb-[env(safe-area-inset-bottom)] pl-[env(safe-area-inset-left)] pr-[env(safe-area-inset-right)] pt-[env(safe-area-inset-top)]'
+          ? 'pb-[var(--safe-bottom)] pt-[var(--safe-top)]'
+          : 'pb-[var(--safe-bottom)] pl-[env(safe-area-inset-left)] pr-[env(safe-area-inset-right)] pt-[var(--safe-top)]'
       }`}
     >
       <header className="mx-auto flex max-w-5xl items-center gap-3 px-5 py-5">
@@ -55,7 +55,9 @@ export default function Layout({ children }: PropsWithChildren) {
         </span>
         <div>
           <p className="text-lg font-extrabold leading-none tracking-wide">PLAN B</p>
-          <p className="mt-1 text-xs text-slate-500">Deine Mobilitätsalternative für Bern</p>
+          <p className="mt-1 text-xs text-slate-500">
+            <span className="hidden sm:inline">Deine </span>Mobilitätsalternative für Bern
+          </p>
         </div>
         <div className="ml-auto flex items-center gap-2">
           {!showPhone && <AccountMenu />}

@@ -22,7 +22,7 @@ const typeFilters: { id: BikeType; label: string }[] = [
 ];
 
 const chip = (active: boolean) =>
-  `whitespace-nowrap rounded-full px-3.5 py-1.5 text-sm font-bold transition ${
+  `tap whitespace-nowrap rounded-full px-3.5 py-1.5 text-sm font-bold transition ${
     active ? 'bg-wine text-white' : 'bg-white text-slate-600 shadow-sm hover:bg-slate-100'
   }`;
 
@@ -72,7 +72,7 @@ export default function StationsPage() {
       <Link
         to="/alternativen"
         state={route}
-        className="inline-flex items-center gap-2 text-sm font-semibold text-slate-600 hover:text-wine"
+        className="tap inline-flex items-center gap-2 text-sm font-semibold text-slate-600 hover:text-wine"
       >
         <ArrowLeft size={17} /> Zurück zu den Alternativen
       </Link>
@@ -117,7 +117,7 @@ export default function StationsPage() {
             />
           </label>
 
-          <div className="mt-3 flex flex-wrap gap-2">
+          <div className="mt-3 flex flex-wrap gap-x-2 gap-y-3">
             {typeFilters.map((f) => (
               <button
                 key={f.id}
@@ -152,7 +152,7 @@ export default function StationsPage() {
                 type="button"
                 aria-pressed={view === id}
                 onClick={() => setView(id)}
-                className={`flex items-center justify-center gap-1.5 rounded-full py-2 text-sm font-bold transition ${
+                className={`tap flex items-center justify-center gap-1.5 rounded-full py-2 text-sm font-bold transition ${
                   view === id ? 'bg-wine text-white' : 'text-slate-600'
                 }`}
               >

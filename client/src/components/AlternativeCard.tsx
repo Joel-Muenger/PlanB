@@ -65,7 +65,7 @@ export default function AlternativeCard({
             state={location.state}
             aria-label="Stationen in der Nähe suchen"
             title="Stationen in der Nähe suchen"
-            className="ml-auto grid h-10 w-10 shrink-0 place-items-center self-start rounded-full bg-wine/5 text-wine transition hover:bg-wine hover:text-white"
+            className="tap ml-auto grid h-10 w-10 shrink-0 place-items-center self-start rounded-full bg-wine/5 text-wine transition hover:bg-wine hover:text-white"
           >
             <Search size={18} />
           </Link>

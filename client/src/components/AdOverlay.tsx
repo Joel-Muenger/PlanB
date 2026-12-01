@@ -118,7 +118,7 @@ export default function AdOverlay({ ads, onFinish }: Props) {
     >
       <canvas ref={canvasRef} aria-hidden="true" className="absolute inset-0 h-full w-full" />
 
-      <header className="relative flex items-center justify-between bg-gradient-to-b from-black/85 to-transparent px-4 pb-3 pt-[calc(env(safe-area-inset-top)+3.5rem)]">
+      <header className="relative flex items-center justify-between bg-gradient-to-b from-black/85 to-transparent px-4 pb-3 pt-[calc(var(--safe-top)+1rem)]">
         <span className="rounded-full border border-white/20 bg-neutral-900/75 px-2.5 py-1 text-xs text-neutral-200 backdrop-blur">
           Anzeige {index + 1} von {ads.length}
         </span>
@@ -126,7 +126,7 @@ export default function AdOverlay({ ads, onFinish }: Props) {
           type="button"
           onClick={next}
           disabled={!progress.canSkip}
-          className={`flex items-center gap-1.5 rounded-full border px-3 py-1.5 text-xs font-semibold backdrop-blur transition ${
+          className={`tap flex items-center gap-1.5 rounded-full border px-3 py-1.5 text-xs font-semibold backdrop-blur transition ${
             progress.canSkip
               ? 'cursor-pointer border-white bg-white text-neutral-900 shadow-[0_2px_10px_rgba(255,255,255,0.4)]'
               : 'cursor-not-allowed border-white/20 bg-neutral-900/75 text-neutral-300'
@@ -137,7 +137,7 @@ export default function AdOverlay({ ads, onFinish }: Props) {
         </button>
       </header>
 
-      <footer className="relative flex flex-col gap-3 bg-gradient-to-t from-black/90 to-transparent px-4 pb-[calc(env(safe-area-inset-bottom)+1.5rem)] pt-4">
+      <footer className="relative flex flex-col gap-3 bg-gradient-to-t from-black/90 to-transparent px-4 pb-[calc(var(--safe-bottom)+1rem)] pt-4">
         <div className="flex items-center gap-3 rounded-2xl border border-white/10 bg-neutral-900/90 p-3 backdrop-blur-xl">
           <div
             aria-hidden="true"

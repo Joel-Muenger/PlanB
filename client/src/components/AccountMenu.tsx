@@ -10,7 +10,7 @@ export default function AccountMenu() {
     return (
       <Link
         to="/anmelden"
-        className="inline-flex items-center gap-1.5 rounded-full bg-white px-3 py-1.5 text-sm font-bold shadow-sm transition hover:text-wine/80"
+        className="tap inline-flex items-center gap-1.5 rounded-full bg-white px-3 py-1.5 text-sm font-bold shadow-sm transition hover:text-wine/80"
       >
         <UserRound size={16} /> Anmelden
       </Link>
@@ -22,12 +22,12 @@ export default function AccountMenu() {
       <Link
         to="/abo"
         title={user.email}
-        className="inline-flex max-w-[11rem] items-center gap-1.5 rounded-full bg-white px-3 py-1.5 text-sm font-bold shadow-sm"
+        className="tap inline-flex max-w-[11rem] items-center gap-1.5 rounded-full bg-white px-3 py-1.5 text-sm font-bold shadow-sm"
       >
         <UserRound size={16} className="shrink-0" />
         <span className="hidden truncate sm:inline">{user.email}</span>
         {plus ? (
-          <span className="inline-flex items-center gap-0.5 rounded-full bg-wine px-1.5 py-0.5 text-[10px] text-white">
+          <span className="inline-flex items-center gap-0.5 rounded-full bg-wine px-1.5 py-0.5 text-[11px] text-white">
             <Sparkles size={10} /> Plus
           </span>
         ) : (
@@ -39,7 +39,7 @@ export default function AccountMenu() {
         onClick={logout}
         aria-label="Abmelden"
         title="Abmelden"
-        className="rounded-full bg-white p-2 shadow-sm transition hover:text-wine/80"
+        className="tap rounded-full bg-white p-2 shadow-sm transition hover:text-wine/80"
       >
         <LogOut size={16} />
       </button>

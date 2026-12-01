@@ -23,6 +23,40 @@ select {
   font: inherit;
 }
 
+/* Safe Areas: auf dem Gerät von iOS, in der iPhone-Vorschau (iframe) die Werte des
+   iPhone 17 Pro, weil der iframe selbst keine Safe Areas kennt. */
+:root {
+  --safe-top: env(safe-area-inset-top, 0px);
+  --safe-bottom: env(safe-area-inset-bottom, 0px);
+}
+html.embedded {
+  --safe-top: 62px;
+  --safe-bottom: 34px;
+}
+
+/* Kartensteuerung: Tippfläche mindestens 44 x 44 pt (Apple HIG). */
+.leaflet-touch .leaflet-bar a {
+  width: 44px;
+  height: 44px;
+  line-height: 44px;
+}
+
+@layer utilities {
+  /* Vergrössert die Tippfläche unsichtbar auf mindestens 44 x 44 pt (Apple HIG). */
+  .tap {
+    position: relative;
+  }
+  .tap::after {
+    content: '';
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    width: max(100%, 44px);
+    height: max(100%, 44px);
+    transform: translate(-50%, -50%);
+  }
+}
+
 /* iPhone-Vorschau: iOS blendet Scrollbalken aus, sie dürfen keine Breite belegen. */
 html.embedded {
   scrollbar-width: none;

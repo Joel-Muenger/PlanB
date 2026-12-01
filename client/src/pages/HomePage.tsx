@@ -77,7 +77,7 @@ export default function HomePage() {
                 onClick={locateOrigin}
                 disabled={locating}
                 title="Nächste Haltestelle zu deinem aktuellen Standort verwenden"
-                className="flex shrink-0 items-center gap-1.5 rounded-lg px-3 py-2 text-sm font-semibold text-wine transition hover:bg-wine/5 disabled:opacity-60"
+                className="tap flex shrink-0 items-center gap-1.5 rounded-lg px-3 py-2 text-sm font-semibold text-wine transition hover:bg-wine/5 disabled:opacity-60"
               >
                 {locating ? (
                   <LoaderCircle size={18} className="animate-spin" />

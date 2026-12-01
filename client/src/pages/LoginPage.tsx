@@ -41,7 +41,7 @@ export default function LoginPage() {
   };
 
   const tabClass = (active: boolean) =>
-    `flex-1 rounded-full px-3 py-2 text-sm font-bold transition ${
+    `tap flex-1 rounded-full px-3 py-2 text-sm font-bold transition ${
       active ? 'bg-wine text-white' : 'text-slate-500 hover:text-wine'
     }`;
 
@@ -120,7 +120,10 @@ export default function LoginPage() {
             Demo-Konto: Die Daten bleiben nur in diesem Browser gespeichert.
           </p>
         </form>
-        <Link to="/" className="mt-4 block text-center text-sm font-bold text-wine">
+        <Link
+          to="/"
+          className="mx-auto mt-2 flex min-h-11 w-fit items-center px-3 text-sm font-bold text-wine"
+        >
           Zurück zur Startseite
         </Link>
       </div>

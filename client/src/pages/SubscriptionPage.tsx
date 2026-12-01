@@ -84,7 +84,10 @@ export default function SubscriptionPage() {
             Werbung frei.
           </p>
         </section>
-        <Link to="/" className="mt-4 block text-center text-sm font-bold text-wine">
+        <Link
+          to="/"
+          className="mx-auto mt-2 flex min-h-11 w-fit items-center px-3 text-sm font-bold text-wine"
+        >
           Zurück zur Startseite
         </Link>
       </div>

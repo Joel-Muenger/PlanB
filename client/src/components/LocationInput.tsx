@@ -27,7 +27,7 @@ export default function LocationInput({
       <label htmlFor={id} className="mb-2 block text-sm font-semibold">
         {label}
       </label>
-      <div className="flex items-center gap-3 rounded-xl border border-slate-200 bg-white py-1 pl-4 pr-1 focus-within:border-wine focus-within:ring-2 focus-within:ring-wine/15">
+      <div className="flex items-center gap-3 rounded-xl border border-slate-200 bg-white pl-4 pr-1 focus-within:border-wine focus-within:ring-2 focus-within:ring-wine/15">
         <MapPin size={19} className="shrink-0 text-wine" />
         <input
           id={id}
@@ -37,7 +37,7 @@ export default function LocationInput({
           aria-invalid={error ? true : undefined}
           aria-describedby={error ? errorId : undefined}
           // text-base auf Mobilgeräten verhindert das automatische Zoomen von iOS beim Fokussieren.
-          className="min-w-0 flex-1 bg-transparent py-2 text-base outline-none placeholder:text-slate-400 sm:text-sm"
+          className="min-w-0 flex-1 bg-transparent py-[13px] text-base outline-none placeholder:text-slate-400 sm:text-sm"
           required
         />
         {action}

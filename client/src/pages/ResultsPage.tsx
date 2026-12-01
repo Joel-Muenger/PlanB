@@ -84,7 +84,7 @@ export default function ResultsPage() {
       {showAd && <AdOverlay ads={AD_SPOTS} onFinish={hideAd} />}
       <Link
         to="/"
-        className="inline-flex items-center gap-2 text-sm font-semibold text-slate-600 hover:text-wine"
+        className="tap inline-flex items-center gap-2 text-sm font-semibold text-slate-600 hover:text-wine"
       >
         <ArrowLeft size={17} /> Route ändern
       </Link>
@@ -142,7 +142,7 @@ export default function ResultsPage() {
                 type="button"
                 aria-pressed={sort === filter.id}
                 onClick={() => setSort(filter.id)}
-                className={`whitespace-nowrap rounded-full px-4 py-2 text-sm font-bold transition ${
+                className={`tap whitespace-nowrap rounded-full px-4 py-2 text-sm font-bold transition ${
                   sort === filter.id
                     ? 'bg-wine text-white'
                     : 'bg-white text-slate-600 shadow-sm hover:bg-slate-100'
