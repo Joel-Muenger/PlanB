@@ -49,7 +49,7 @@ export default defineConfig(({ mode }) => ({
     react(),
     VitePWA({
       registerType: 'autoUpdate',
-      includeAssets: ['favicon.ico', 'apple-touch-icon-180x180.png', 'logo.svg'],
+      includeAssets: ['favicon.ico', 'apple-touch-icon-180x180.png', 'logo.svg', 'logo-planb.png'],
       manifest: {
         name: 'Plan B – Mobilität Bern',
         short_name: 'Plan B',
