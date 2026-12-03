@@ -24,7 +24,7 @@
     "name": "Bären Taxi",
     "category": "taxi",
     "travelTime": 18,
-    "price": 42,
+    "price": 22,
     "sustainabilityScore": 2,
     "providerUrl": "https://www.baerentaxi.ch",
     "status": "limited",
@@ -40,7 +40,7 @@
     "name": "PubliBike",
     "category": "bike",
     "travelTime": 25,
-    "price": 7,
+    "price": 4,
     "sustainabilityScore": 9,
     "providerUrl": "https://www.publibike.ch",
     "status": "available"
