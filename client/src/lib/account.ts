@@ -7,7 +7,7 @@
  */
 import type { Database } from 'sql.js';
 
-export const PLUS_PRICE_CHF = 2.9;
+export const PLUS_PRICE_CHF = 3;
 export const PLUS_PERIOD_DAYS = 30;
 export const MIN_PASSWORD_LENGTH = 8;
 const PBKDF2_ITERATIONS = 100_000;
